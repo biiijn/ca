@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Rental Application - Project Report</title>
+    <style>
+        @page {
+            margin: 2cm;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #0D7C66;
+            border-bottom: 3px solid #0D7C66;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        h2 {
+            color: #0D7C66;
+            margin-top: 30px;
+            border-left: 4px solid #0D7C66;
+            padding-left: 15px;
+        }
+        h3 {
+            color: #41B3A2;
+            margin-top: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: linear-gradient(135deg, #0D7C66 0%, #41B3A2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .header h1 {
+            color: white;
+            border: none;
+            margin: 0;
+        }
+        .header p {
+            margin: 10px 0 0 0;
+            font-size: 1.1em;
+        }
+        .section {
+            margin-bottom: 30px;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #0D7C66;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .feature-card h4 {
+            color: #0D7C66;
+            margin-top: 0;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+        .feature-card p {
+            margin: 0;
+            font-size: 0.95em;
+            color: #666;
+        }
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        .tech-badge {
+            background: #0D7C66;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+        ul {
+            margin: 10px 0;
+        }
+        li {
+            margin: 8px 0;
+        }
+        .info-box {
+            background: #e8f5f3;
+            border: 1px solid #0D7C66;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+            font-size: 0.9em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        th {
+            background: #0D7C66;
+            color: white;
+            font-weight: 600;
+        }
+        tr:hover {
+            background: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Car Rental Application</h1>
+        <p>Project Report</p>
+        <p style="font-size: 0.9em; margin-top: 10px;">Flutter Mobile Application</p>
+    </div>
+
+    <div class="section">
+        <h2>1. Project Overview</h2>
+        <p>The Car Rental Application is a modern, feature-rich mobile application built using Flutter framework. It provides a comprehensive platform for users to browse, search, and book rental cars with an intuitive and visually appealing interface.</p>
+        
+        <div class="info-box">
+            <strong>Platform:</strong> Android & iOS (Cross-platform)<br>
+            <strong>Framework:</strong> Flutter 3.9.0+<br>
+            <strong>Architecture:</strong> MVP (Model-View-Provider)<br>
+            <strong>Version:</strong> 1.0.0
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Key Features</h2>
+        
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h4>🔐 User Authentication</h4>
+                <p>Secure login system with email and password validation</p>
+            </div>
+            
+            <div class="feature-card">
+                <h4>🚗 Car Browsing</h4>
+                <p>Browse extensive collection of rental cars with detailed specifications</p>
+            </div>
+            
+            <div class="feature-card">
+                <h4>🔍 Smart Search</h4>
+                <p>Real-time search by car name, brand, or model with instant results</p>
+            </div>
+            
+            <div class="feature-card">
+                <h4>🏷️ Brand Filtering</h4>
+                <p>Filter cars by premium brands (Tesla, Ferrari, BMW, Porsche, etc.)</p>
+            </div>
+            
+            <div class="feature-card">
+                <h4>📅 Booking Management</h4>
+                <p>Date selection, price calculation, and booking confirmation</p>
+            </div>
+            
+            <div class="feature-card">
+                <h4>🗂️ My Trips</h4>
+                <p>View booking history with status tracking and trip details</p>
+            </div>
+            
+            <div class="feature-card">
+                <h4>❌ Cancel Booking</h4>
+                <p>Cancel confirmed bookings with automatic car availability updates</p>
+            </div>
+            
+            <div class="feature-card">
+                <h4>🎨 Modern UI/UX</h4>
+                <p>Beautiful teal-themed interface with smooth animations</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Feature Details</h2>
+        
+        <h3>3.1 Authentication System</h3>
+        <ul>
+            <li>Email and password-based login</li>
+            <li>Input validation and error handling</li>
+            <li>Demo credentials for testing</li>
+            <li>Persistent user sessions</li>
+        </ul>
+
+        <h3>3.2 Car Discovery</h3>
+        <ul>
+            <li><strong>Home View:</strong> Featured and popular cars sections</li>
+            <li><strong>Car List View:</strong> Complete catalog with grid layout</li>
+            <li><strong>Car Details View:</strong> Comprehensive car information including specifications, pricing, and availability</li>
+            <li><strong>Search Functionality:</strong> Case-insensitive, multi-field search</li>
+            <li><strong>Filter Options:</strong> Brand-based filtering with visual chips</li>
+        </ul>
+
+        <h3>3.3 Booking System</h3>
+        <ul>
+            <li>Interactive date picker for pickup and return dates</li>
+            <li>Automatic price calculation based on rental duration</li>
+            <li>Visual payment summary with breakdown</li>
+            <li>Booking confirmation with status tracking</li>
+            <li>Automatic car availability status updates</li>
+        </ul>
+
+        <h3>3.4 Trip Management</h3>
+        <ul>
+            <li>View all bookings with color-coded status badges</li>
+            <li>Status types: Pending, Confirmed, Completed, Cancelled</li>
+            <li>Cancel booking with confirmation dialog</li>
+            <li>Automatic car re-availability on cancellation</li>
+            <li>Pull-to-refresh for latest updates</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>4. Technical Stack</h2>
+        
+        <div class="tech-stack">
+            <span class="tech-badge">Flutter 3.9.0</span>
+            <span class="tech-badge">Dart</span>
+            <span class="tech-badge">Provider (State Management)</span>
+            <span class="tech-badge">Shared Preferences</span>
+            <span class="tech-badge">Google Fonts</span>
+            <span class="tech-badge">Flutter SVG</span>
+            <span class="tech-badge">Intl (Date Formatting)</span>
+        </div>
+
+        <h3>4.1 Architecture Pattern</h3>
+        <p>The application follows the MVP (Model-View-Provider) architecture pattern:</p>
+        <ul>
+            <li><strong>Models:</strong> Data structures (Car, Booking, User, Location)</li>
+            <li><strong>Views:</strong> UI components and screens</li>
+            <li><strong>Providers:</strong> Business logic and state management</li>
+            <li><strong>Repositories:</strong> Data access layer</li>
+            <li><strong>Services:</strong> Mock data service for demonstration</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>5. Application Statistics</h2>
+        
+        <table>
+            <tr>
+                <th>Component</th>
+                <th>Count</th>
+            </tr>
+            <tr>
+                <td>Total Screens</td>
+                <td>8+</td>
+            </tr>
+            <tr>
+                <td>Reusable Widgets</td>
+                <td>10+</td>
+            </tr>
+            <tr>
+                <td>Data Models</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>Providers</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>Available Cars</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>Car Brands</td>
+                <td>6+</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>6. User Interface Design</h2>
+        
+        <h3>Color Scheme</h3>
+        <ul>
+            <li><strong>Primary:</strong> Teal (#0D7C66)</li>
+            <li><strong>Secondary:</strong> Light Teal (#41B3A2)</li>
+            <li><strong>Background:</strong> Off-white (#F5F5F5)</li>
+            <li><strong>Accent:</strong> Status-specific colors (Success, Error, Warning)</li>
+        </ul>
+
+        <h3>Design Principles</h3>
+        <ul>
+            <li>Clean and modern interface</li>
+            <li>Consistent spacing and padding</li>
+            <li>Rounded corners for softer appearance</li>
+            <li>Card-based layouts for better organization</li>
+            <li>Visual feedback for user interactions</li>
+            <li>Responsive design for various screen sizes</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>7. Key Functionalities</h2>
+        
+        <h3>7.1 Real-time Search</h3>
+        <p>Advanced search system that filters cars instantly as users type, supporting searches across car names, brands, and models with case-insensitive matching.</p>
+
+        <h3>7.2 Dynamic Availability Management</h3>
+        <p>Intelligent system that automatically updates car availability when bookings are created or cancelled, ensuring accurate real-time inventory.</p>
+
+        <h3>7.3 Smart Filtering</h3>
+        <p>Multi-level filtering system combining brand selection and search queries, allowing users to narrow down options efficiently.</p>
+
+        <h3>7.4 Price Calculation</h3>
+        <p>Automatic calculation of total rental cost based on selected dates, with visual price breakdown for transparency.</p>
+    </div>
+
+    <div class="section">
+        <h2>8. Future Enhancements</h2>
+        <ul>
+            <li>Integration with real backend API</li>
+            <li>Payment gateway integration</li>
+            <li>User profile management</li>
+            <li>Location-based car availability</li>
+            <li>Push notifications for booking updates</li>
+            <li>Reviews and ratings system</li>
+            <li>Favorite cars feature</li>
+            <li>Multi-language support</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>9. Conclusion</h2>
+        <p>The Car Rental Application successfully demonstrates a full-featured mobile application with modern design principles and robust functionality. Built with Flutter, it offers cross-platform compatibility while maintaining high performance and user experience standards. The MVP architecture ensures maintainability and scalability for future enhancements.</p>
+        
+        <p>The application effectively addresses the core needs of a car rental service, providing users with an intuitive interface to browse, search, book, and manage their car rentals efficiently.</p>
+    </div>
+
+    <div class="footer">
+        <p><strong>Car Rental Application</strong></p>
+        <p>Version 1.0.0 | Flutter Mobile Application</p>
+        <p>Generated: January 2026</p>
+    </div>
+</body>
+</html>
